@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio | Ananda Rifaldo Pratama</title>
+  <link rel="icon" href="assets/img/logo-smk.png" type="image/png">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- PRELOADER ANIMATION -->
+  <div id="preloader" class="preloader">
+    <div class="floating-badge badge-tl">HTML</div>
+    <div class="floating-badge badge-tr">CSS</div>
+    <div class="floating-badge badge-bl">JS</div>
+    <div class="floating-badge badge-br">NET</div>
+    <div class="floating-badge badge-bc">SQL</div>
+
+    <div class="loader-center">
+      <span class="loader-sub">— WELCOME TO MY —</span>
+      <h1 class="loader-title">Porto<span>folio</span></h1>
+      <div class="loader-bar-wrap">
+        <div class="loader-meta">
+          <span>LOADING PORTOFOLIO</span>
+          <span id="loaderPercent">0%</span>
+        </div>
+        <div class="loader-track">
+          <div id="loaderFill" class="loader-fill"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BACKGROUND GRID & GLOW -->
+  <div class="cyber-grid"></div>
+  <div class="emerald-glow glow-top"></div>
+  <div class="emerald-glow glow-mid"></div>
+
+  <!-- NAVBAR -->
+  <header class="header">
+    <nav class="navbar container">
+      <a href="#home" class="brand">
+        <img src="assets/img/logo-smk.png" alt="Logo" onerror="this.src='https://via.placeholder.com/36?text=AR'">
+        <span>Ananda <strong>Rifaldo</strong></span>
+      </a>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#education" class="nav-link">Pendidikan</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#certificates" class="nav-link">Sertifikat</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-right">
+        <span class="time-pill" id="liveClock">BLITAR • --:--</span>
+        <!-- TOMBOL TOGGLE TEMA -->
+        <button class="theme-toggle-btn" id="themeToggle" aria-label="Ganti Tema">🌙</button>
+        <button class="nav-toggle" id="navToggle" aria-label="Menu">&#9776;</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO SECTION + DRAGGABLE LANYARD ID CARD -->
+    <section id="home" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="greet-line">
+            <span class="dot-emerald"></span> Halo, saya
+          </div>
+          <h1 class="hero-name">
+            <span class="solid-text">ANANDA</span>
+            <span class="outline-text">RIFALDO</span>
+          </h1>
+          <p class="hero-role">Seorang <span class="emerald-text">TJKT Student & Web Enthusiast</span></p>
+          <p class="hero-desc">
+            Pelajar <strong>XI TJKT 1 (Absen 07)</strong> di <strong>SMKN 1 Kota Blitar</strong>. Fokus membangun aplikasi web modern, administrasi server, serta merancang infrastruktur jaringan yang handal.
+          </p>
+
+          <div class="hero-meta-tags">
+            <span>📍 Blitar, Indonesia</span>
+            <span>&lt;/&gt; available for projects</span>
+          </div>
+
+          <!-- PEMUTAR MUSIK SPOTIFY EMBED #1 -->
+          <div class="audio-player-box glow-card" style="padding: 1rem; margin-bottom: 1.5rem; max-width: 440px;">
+            <div style="font-size: 0.75rem; font-weight: 700; color: var(--emerald-bright); margin-bottom: 0.6rem; display: flex; align-items: center; gap: 0.5rem;">
+              <span>🎵</span> SPOTIFY LISTENING ROOM #1
+            </div>
+            <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/2msVL27VsXqIaDh1A9iSAO?utm_source=generator&si=e7c6be2adae74278" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+          </div>
+
+          <!-- PEMUTAR MUSIK SPOTIFY EMBED #2 -->
+          <div class="audio-player-box glow-card" style="padding: 1rem; margin-bottom: 1.5rem; max-width: 440px;">
+            <div style="font-size: 0.75rem; font-weight: 700; color: var(--emerald-bright); margin-bottom: 0.6rem; display: flex; align-items: center; gap: 0.5rem;">
+              <span>🎧</span> SPOTIFY LISTENING ROOM #2
+            </div>
+            <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/07RkCGjfy4Dr7dryKCHxNO?utm_source=generator&si=85fd40abefb14b47" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+          </div>
+
+          <div class="hero-btns">
+            <a href="#projects" class="btn-emerald">Lihat Proyek ↗</a>
+            <a href="#contact" class="btn-dark">Kontak Saya →</a>
+          </div>
+        </div>
+
+        <!-- AREA KARTU ID GANTUNG FISIKA -->
+        <div class="lanyard-stage reveal" id="lanyardStage">
+          <svg class="lanyard-svg" id="lanyardSvg">
+            <defs>
+              <pattern id="strapPattern" width="20" height="20" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+                <rect width="20" height="20" fill="#101916" />
+                <line x1="0" y1="0" x2="0" y2="20" stroke="#10b981" stroke-width="2" stroke-opacity="0.35" />
+              </pattern>
+            </defs>
+            <path id="strapShadow" d="" stroke="rgba(0,0,0,0.6)" stroke-width="32" fill="none" stroke-linecap="round" />
+            <path id="strapMain" d="" stroke="url(#strapPattern)" stroke-width="28" fill="none" stroke-linecap="round" />
+            <path id="strapBorder" d="" stroke="rgba(16,185,129,0.4)" stroke-width="28" fill="none" stroke-dasharray="1 0" opacity="0.2" />
+          </svg>
+
+          <div class="id-card-physics" id="draggableCard" title="Klik & tarik kartu ini!">
+            <div class="id-clip"></div>
+            <div class="id-card-inner">
+              <div class="id-top-bar">
+                <span class="id-logo">AR // 07</span>
+                <span class="id-code">&lt;/&gt;</span>
+              </div>
+              <div class="id-big-title">ANANDA<br><span>RIFALDO</span></div>
+              <div class="id-photo-wrap">
+                <img src="assets/img/profile.jpg" alt="Ananda Rifaldo" draggable="false" onerror="this.src='https://via.placeholder.com/300x340?text=Ananda+Rifaldo'">
+                <div class="id-overlay-role">NETWORK &amp; WEB<br>DEVELOPER</div>
+              </div>
+              <div class="id-bottom-bar">
+                <span>XI TJKT 1</span>
+                <span class="id-badge-url">smkn1blitar.sch.id</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="marquee-strip">
+        <div class="marquee-track">
+          <span>+ LEARN &nbsp; • &nbsp; CODE &nbsp; • &nbsp; NETWORK &nbsp; • &nbsp; BUILD &nbsp; • &nbsp; DEPLOY &nbsp; • &nbsp; INNOVATE &nbsp; • &nbsp;</span>
+          <span>+ LEARN &nbsp; • &nbsp; CODE &nbsp; • &nbsp; NETWORK &nbsp; • &nbsp; BUILD &nbsp; • &nbsp; DEPLOY &nbsp; • &nbsp; INNOVATE &nbsp; • &nbsp;</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="about section">
+      <div class="container">
+        <div class="sec-header reveal">
+          <span class="sec-index">01 / PORTOFOLIO</span>
+          <h2 class="animate-split-word">Tentang Saya &amp; Keahlian</h2>
+          <p>Transforming ideas into digital &amp; network experiences</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text-card glow-card reveal">
+            <p>
+              Saya adalah siswa jurusan <strong>Teknik Jaringan Komputer dan Telekomunikasi (XI TJKT 1)</strong> di <strong>SMKN 1 Kota Blitar</strong> yang memiliki ketertarikan besar pada cara kerja jaringan komputer, server, dan pengembangan aplikasi web.
+            </p>
+            <div class="about-pills">
+              <span>✓ clean interfaces</span>
+              <span>✓ network troubleshooting</span>
+              <span>✓ learning by building</span>
+            </div>
+          </div>
+
+          <div class="about-side-card glow-card reveal">
+            <div class="side-card-head">
+              <span>01 / 04</span>
+              <span class="status-live">● XI TJKT 1 • ABSEN 07</span>
+            </div>
+            <div class="biodata-list">
+              <div><span>Nama</span><strong>Ananda Rifaldo Pratama</strong></div>
+              <div><span>Kelas</span><strong>XI TJKT 1</strong></div>
+              <div><span>No. Absen</span><strong>07</strong></div>
+              <div><span>Sekolah</span><strong>SMKN 1 Kota Blitar</strong></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ZIG-ZAG EDUCATION / BENTO CONTAINER -->
+    <section id="education" class="education section">
+      <div class="container">
+        <div class="education-container-box glow-card reveal">
+          
+          <div class="sec-header" style="margin-bottom: 2rem;">
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+              <span class="sec-index" style="margin-bottom: 0;">02 / LEARNING PATH</span>
+              <span style="font-size: 0.75rem; color: var(--text-muted); background: rgba(255,255,255,0.05); padding: 0.2rem 0.6rem; border-radius: 6px;">01–03</span>
+            </div>
+            <h2 class="animate-split-word" style="font-size: 2.3rem; margin-top: 0.4rem;">Perjalanan Pendidikan</h2>
+          </div>
+
+          <div class="edu-path-grid">
+            
+            <div class="edu-bento-card left-pos reveal">
+              <div class="edu-card-top">
+                <span class="edu-badge-num">01</span>
+                <div class="edu-icon-box">🏫</div>
+              </div>
+              <div style="font-size: 0.72rem; letter-spacing: 1.2px; color: var(--text-muted); margin-bottom: 0.2rem;">SEKOLAH DASAR</div>
+              <h3>SDN Sumber 03</h3>
+              <p>Menyelesaikan fondasi pendidikan dasar dengan kedisiplinan dan eksplorasi awal sains dasar.</p>
+              <div style="margin-top: 1rem; font-size: 0.78rem; color: var(--emerald-bright);">2016 – 2022 • Sumber, Blitar</div>
+            </div>
+
+            <div class="edu-bento-card right-pos reveal">
+              <div class="edu-card-top">
+                <span class="edu-badge-num">02</span>
+                <div class="edu-icon-box">📖</div>
+              </div>
+              <div style="font-size: 0.72rem; letter-spacing: 1.2px; color: var(--text-muted); margin-bottom: 0.2rem;">SEKOLAH MENENGAH PERTAMA</div>
+              <h3>MTsN 2 Blitar</h3>
+              <p>Mengembangkan potensi akademik, pemahaman teknologi dasar, serta aktif dalam kegiatan ekstrakurikuler.</p>
+              <div style="margin-top: 1rem; font-size: 0.78rem; color: var(--emerald-bright);">2022 – 2025 • Kab. Blitar</div>
+            </div>
+
+            <div class="edu-bento-card left-pos reveal">
+              <div class="edu-card-top">
+                <span class="edu-badge-num">03</span>
+                <div class="edu-icon-box">⚡</div>
+              </div>
+              <div style="font-size: 0.72rem; letter-spacing: 1.2px; color: var(--text-muted); margin-bottom: 0.2rem;">SEKOLAH MENENGAH KEJURUAN</div>
+              <h3>SMKN 1 Kota Blitar</h3>
+              <p>Fokus mendalam pada administrasi server, routing MikroTik, topologi jaringan, serta pengembangan web modern.</p>
+              <div style="margin-top: 1rem; font-size: 0.78rem; color: var(--emerald-bright);">XI TJKT 1 • Absen 07 • 2025 – Sekarang</div>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- TECH STACK -->
+    <section id="skills" class="skills section">
+      <div class="container">
+        <div class="sec-header center reveal">
+          <span class="sec-index">MY SKILLS</span>
+          <h2 class="big-stack-title animate-split-word">TECH STACK</h2>
+          <p>Tools &amp; teknologi yang sering saya gunakan.</p>
+        </div>
+
+        <div class="circuit-hub reveal">
+          <div class="circuit-col left-col">
+            <div class="skill-node glow-card">
+              <div class="node-icon">🌐</div>
+              <div><h4>HTML5 &amp; CSS3</h4><span>Web foundation</span></div>
+            </div>
+            <div class="skill-node glow-card">
+              <div class="node-icon">⚡</div>
+              <div><h4>JavaScript</h4><span>Interactive logic</span></div>
+            </div>
+          </div>
+          <div class="circuit-center">
+            <div class="hub-core">
+              <span>&lt;/&gt;</span>
+              <strong>TECH<br>STACK</strong>
+            </div>
+          </div>
+          <div class="circuit-col right-col">
+            <div class="skill-node glow-card">
+              <div class="node-icon">📡</div>
+              <div><h4>MikroTik RouterOS</h4><span>Routing</span></div>
+            </div>
+            <div class="skill-node glow-card">
+              <div class="node-icon">🔌</div>
+              <div><h4>Cisco Packet Tracer</h4><span>Simulation</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="projects section">
+      <div class="container">
+        <div class="sec-header reveal">
+          <span class="sec-index">03 / WORK</span>
+          <h2 class="animate-split-word">Project Pilihan Karya Saya</h2>
+        </div>
+        <div class="work-grid" id="projectGrid"></div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATES SECTION -->
+    <section id="certificates" class="certificates section">
+      <div class="container">
+        <div class="education-container-box glow-card reveal">
+          
+          <div class="sec-header" style="margin-bottom: 2rem;">
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+              <span class="sec-index" style="margin-bottom: 0;">04 / ACHIEVEMENTS</span>
+              <span style="font-size: 0.75rem; color: var(--text-muted); background: rgba(255,255,255,0.05); padding: 0.2rem 0.6rem; border-radius: 6px;">01–02</span>
+            </div>
+            <h2 class="animate-split-word" style="font-size: 2.3rem; margin-top: 0.4rem;">Sertifikat &amp; Penghargaan</h2>
+          </div>
+
+          <div class="work-grid">
+            <!-- Sertifikat 1 -->
+            <article class="work-card glow-card reveal">
+              <div class="work-img" style="height: 200px; cursor: pointer;" onclick="openCertModal('assets/img/sertifikat-ramadan.jpg', 'Pondok Ramadan 1446 H')">
+                <img src="assets/img/sertifikat-ramadan.jpg" alt="Sertifikat Pondok Ramadan" onerror="this.src='https://via.placeholder.com/500x280/0b1915/10b981?text=Sertifikat+Pondok+Ramadan'">
+              </div>
+              <div class="work-body">
+                <span class="work-cat">SERTIFIKAT RESMI // KEGIATAN</span>
+                <h3>Pondok Ramadan 1446 H</h3>
+                <p>Pondok Pesantren APIS Sanan Gondang Blitar (27 Feb – 2 Maret 2026).</p>
+                <button class="btn-emerald" style="margin-top: 1rem; padding: 0.5rem 1rem; font-size: 0.8rem; width: 100%; cursor: pointer;" onclick="openCertModal('assets/img/sertifikat-ramadan.jpg', 'Pondok Ramadan 1446 H')">Perbesar Gambar 🔍</button>
+              </div>
+            </article>
+
+            <!-- Sertifikat 2 -->
+            <article class="work-card glow-card reveal">
+              <div class="work-img" style="height: 200px; cursor: pointer;" onclick="openCertModal('assets/img/sertifikat-kkni.jpg', 'Sertifikasi KKNI Level II TJKT')">
+                <img src="assets/img/sertifikat-kkni.jpg" alt="Sertifikasi KKNI Level II TJKT" onerror="this.src='https://via.placeholder.com/500x280/0b1915/10b981?text=Sertifikasi+KKNI+TJKT'">
+              </div>
+              <div class="work-body">
+                <span class="work-cat">SERTIFIKAT KOMPETENSI // TJKT</span>
+                <h3>Sertifikasi KKNI Level II TJKT</h3>
+                <p>Uji Kompetensi Keahlian SMKN 1 Blitar dengan predikat Kompeten.</p>
+                <button class="btn-emerald" style="margin-top: 1rem; padding: 0.5rem 1rem; font-size: 0.8rem; width: 100%; cursor: pointer;" onclick="openCertModal('assets/img/sertifikat-kkni.jpg', 'Sertifikasi KKNI Level II TJKT')">Perbesar Gambar 🔍</button>
+              </div>
+            </article>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- MODAL POPUP LIGHTBOX UNTUK SERTIFIKAT -->
+    <div id="certModal" class="cert-modal-overlay">
+      <div class="cert-modal-content glow-card">
+        <button class="cert-close-btn" onclick="closeCertModal()">&times;</button>
+        <h3 id="modalTitle" style="color: var(--emerald-bright); margin-bottom: 1rem; font-size: 1.2rem;"></h3>
+        <div class="cert-modal-img-wrap">
+          <img id="modalImg" src="" alt="Preview Sertifikat" onerror="this.src='https://via.placeholder.com/800x500/0b1915/10b981?text=Gambar+Sertifikat'">
+        </div>
+      </div>
+    </div>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="contact section">
+      <div class="container">
+        <div class="sec-header center reveal">
+          <span class="sec-index">05 / CONNECT</span>
+          <h2 class="animate-split-word">Mari Terhubung Bersama</h2>
+        </div>
+        <div class="contact-panel glow-card reveal">
+          <form id="contactForm" novalidate>
+            <div class="form-2col">
+              <div class="field">
+                <label for="senderName">Nama Lengkap</label>
+                <input type="text" id="senderName" placeholder="Masukkan nama Anda" required>
+              </div>
+              <div class="field">
+                <label for="senderEmail">Email</label>
+                <input type="email" id="senderEmail" placeholder="nama@email.com" required>
+              </div>
+            </div>
+            <div class="field">
+              <label for="senderMessage">Pesan</label>
+              <textarea id="senderMessage" rows="4" placeholder="Tulis pesan Anda..." required></textarea>
+            </div>
+            <button type="submit" class="btn-emerald w-full">Kirim Pesan ↗</button>
+            <p id="formFeedback" class="feedback"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 <strong>Ananda Rifaldo Pratama</strong> (Absen 07) — XI TJKT 1 SMKN 1 Kota Blitar.</p>
+    </div>
+  </footer>
+
+  <!-- CDN GSAP & SCROLLTRIGGER -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
